@@ -1,7 +1,8 @@
 #Dokumenty MongoDB
 
 Definicja testu:
-```javascript{
+```javascript
+{
     _id: ObjectId("wygenerowane"),
     name: "nazwa",
     questions: [
@@ -17,10 +18,12 @@ Definicja testu:
         }
     ],
     candidate_ids: ["222222222222222", "33333333333333", "444444444444"] //congito id
-}`
+}
+```
 
 Rozwiązany test:
-```javascript{
+```javascript
+{
     _id: ObjectId("wygenerowane"),
     test_id: "11111111111111111111", 
     candidate_id: "22222222222222222", //congito id
@@ -34,5 +37,6 @@ Rozwiązany test:
             answer: "This test"
         }
     ]
-}`
+}
+```
 
