@@ -30,7 +30,7 @@ Rozwiązany test:
     answers: [
         {
             no: "1",
-            answer: ["1", "3"]
+            answer: "3"
         },
         {
             no: "2",
