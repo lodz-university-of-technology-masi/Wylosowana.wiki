@@ -5,16 +5,21 @@ Definicja testu:
 {
     _id: ObjectId("wygenerowane"),
     name: "nazwa",
-    questions: [
+    langs: [
         {
-            no: "1",
-            question: "How dare you?",
-            answers: ["With aplomb", "Oh, I dare", "Easily", "lmao"],
-            correct: "2, 3" //array indices
-        },
-        {
-            no: "2",
-            question: "Biggest dissapointment in your life?"
+            lang: "EN",
+            questions: [
+                    {
+                        no: "1",
+                        question: "How dare you?",
+                        answers: ["With aplomb", "Oh, I dare", "Easily", "lmao"],
+                        correct: "2, 3" //array indices
+                    },
+                    {
+                        no: "2",
+                        question: "Biggest dissapointment in your life?"
+                    }
+                ]
         }
     ],
     candidate_ids: ["222222222222222", "33333333333333", "444444444444"] //congito id
