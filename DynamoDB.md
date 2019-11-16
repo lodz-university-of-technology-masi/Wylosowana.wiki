@@ -4,7 +4,7 @@ Definicja testu:
 ```javascript
 {
     id: ObjectId("wygenerowane"),
-    name: "nazwa",
+    testName: "nazwa",
     langs: [
         {
             lang: "EN",
