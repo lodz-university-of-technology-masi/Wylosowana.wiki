@@ -3,7 +3,7 @@
 Definicja testu:
 ```javascript
 {
-    _id: ObjectId("wygenerowane"),
+    id: ObjectId("wygenerowane"),
     name: "nazwa",
     langs: [
         {
