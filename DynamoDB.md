@@ -1,4 +1,4 @@
-#Dokumenty MongoDB
+#Dokumenty DynamoDB
 
 Definicja testu:
 ```javascript
