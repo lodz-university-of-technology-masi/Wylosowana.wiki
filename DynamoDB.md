@@ -31,7 +31,7 @@ Rozwiązany test:
 {
     id: 1, // generowane automatycznie przez API
     test_id: 11111111111111111111, 
-    login "ofensywnyTatarak7", //congito login
+    login: "ofensywnyTatarak7", //congito login
     answers: [
         {
             no: 1,
