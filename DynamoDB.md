@@ -13,7 +13,7 @@ Definicja testu:
                         "no": 1,
                         "question": "How dare you?",
                         "answers": ["With aplomb", "Oh, I dare", "Easily", "lmao"],
-                        "correct": "2, 3"
+                        "correct": [2, 3]
                     },
                     {
                         "no": 2,
