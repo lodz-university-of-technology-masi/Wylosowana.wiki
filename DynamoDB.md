@@ -22,7 +22,7 @@ Definicja testu:
                 ]
         }
     ],
-    "candidate_ids": [222222222222222, 33333333333333, 444444444444]
+    "candidate_logins": ["AndrzejLopez123", "SwietyMikolaj14", "ofensywnyTatarak7"]
 }
 ```
 
@@ -31,7 +31,7 @@ Rozwiązany test:
 {
     id: 1, // generowane automatycznie przez API
     test_id: 11111111111111111111, 
-    candidate_id: "22222222222222222", //congito id
+    login "ofensywnyTatarak7", //congito login
     answers: [
         {
             no: 1,
