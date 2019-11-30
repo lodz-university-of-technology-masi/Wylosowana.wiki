@@ -30,7 +30,7 @@ Rozwiązany test:
 ```javascript
 {
     id: 1, // generowane automatycznie przez API
-    test_id: 11111111111111111111, 
+    testId: 11111111111111111111, 
     login: "ofensywnyTatarak7", //congito login
     answers: [
         {
