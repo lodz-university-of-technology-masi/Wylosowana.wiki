@@ -39,6 +39,7 @@ Rozwiązany test:
         },
         {
             no: 2,
+            lang="EN",
             answer: "This test"
         }
     ]
