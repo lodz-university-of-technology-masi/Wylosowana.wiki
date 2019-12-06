@@ -4,7 +4,7 @@ Schemat endpointów API:
  - GET: zwraca wszystkie testy
  - POST: przyjmuje test zgodny ze schemą z pliku /handlers/models/testInputModel.json
  /{id}
-  - GET: zwraca test o danym ID
+  - GET: zwraca test o id {id}
 
  /answers
   - POST: przyjmuje odpowiedzi z testu zgodny ze schemą z pliku /handlers/models/answerInputModel.json
