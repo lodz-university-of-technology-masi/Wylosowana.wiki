@@ -32,6 +32,7 @@ Rozwiązany test:
     id: 1, // generowane automatycznie przez API
     testId: 11111111111111111111, 
     login: "ofensywnyTatarak7", //congito login
+    lang: "EN",
     answers: [
         {
             no: 1,
@@ -39,7 +40,6 @@ Rozwiązany test:
         },
         {
             no: 2,
-            lang: "EN",
             answer: "This test"
         }
     ]
