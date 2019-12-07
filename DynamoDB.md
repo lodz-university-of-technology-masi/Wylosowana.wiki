@@ -29,18 +29,18 @@ Definicja testu:
 Rozwiązany test:
 ```javascript
 {
-    id: 1, // generowane automatycznie przez API
-    testId: 11111111111111111111, 
-    login: "ofensywnyTatarak7", //congito login
-    lang: "EN",
-    answers: [
+    "id": 12312312123123 //generowane automatycznie
+    "testId": 42246743145286, 
+    "login": "ofensywnyTatarak7", 
+    "lang": "EN",
+    "answers": [
         {
-            no: 1,
-            answers: [3, 0]
+            "no": 1,
+            "answers": [3, 0]
         },
         {
-            no: 2,
-            answer: "This test"
+            "no": 2,
+            "answer": "This test"
         }
     ]
 }
