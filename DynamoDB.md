@@ -35,7 +35,7 @@ Rozwiązany test:
     "answers": [
         {
             "no": 1,
-            "answers": [3, 0]
+            "answers": ["3", "0"]
         },
         {
             "no": 2,
