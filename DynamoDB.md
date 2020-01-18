@@ -28,7 +28,6 @@ Definicja testu:
 Rozwiązany test:
 ```javascript
 {
-    "id": 12312312123123 //generowane automatycznie
     "testId": 42246743145286, 
     "login": "ofensywnyTatarak7", 
     "lang": "EN",
