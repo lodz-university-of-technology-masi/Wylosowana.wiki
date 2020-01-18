@@ -3,7 +3,6 @@
 Definicja testu:
 ```javascript
 {
-    "id": 54564321 //generowane automatycznie przez API 
     "testName": "nazwa",
     "langs": [
         {
@@ -13,7 +12,7 @@ Definicja testu:
                         "no": 1,
                         "question": "How dare you?",
                         "answers": ["With aplomb", "Oh, I dare", "Easily", "lmao"],
-                        "correct": [2, 3]
+                        "correct": ["2", "3"]
                     },
                     {
                         "no": 2,
@@ -22,7 +21,7 @@ Definicja testu:
                 ]
         }
     ],
-    "candidate_logins": ["AndrzejLopez123", "SwietyMikolaj14", "ofensywnyTatarak7"]
+    "candidateLogins": ["AndrzejLopez123", "SwietyMikolaj14", "ofensywnyTatarak7"]
 }
 ```
 
