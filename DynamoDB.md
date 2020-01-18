@@ -28,7 +28,7 @@ Definicja testu:
 Rozwiązany test:
 ```javascript
 {
-    "testId": 42246743145286, 
+    "testId": "A654asd635a4sd65as4d65as4d65as4d6a5sd4a6sd54a6s5d4a6s5d4", 
     "login": "ofensywnyTatarak7", 
     "lang": "EN",
     "answers": [
